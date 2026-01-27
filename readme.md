@@ -2,7 +2,7 @@
 
 Project decsription
 
-## Installation instruction
+## Installation instruction - fixed
 - 1
 - 2
 - 3
